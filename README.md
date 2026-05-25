@@ -182,7 +182,6 @@ This Flask application can be deployed to cloud hosting environments:
 ## 📄 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## ✉️ Feedback and Support
-For questions, suggestions, or support, please open an issue in this repository or contact **usman.bvp@gmail.com**.
+## ✉️ Contact
+For questions, suggestions, or support, please contact **chandravanshisneha102@gmail.com**.
 
-⭐ **If you find this project helpful, please give it a star!**
