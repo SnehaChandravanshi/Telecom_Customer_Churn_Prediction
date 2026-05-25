@@ -4,15 +4,6 @@
   <strong>An End-to-End Data Science & Business Intelligence Project to Predict and Analyze Customer Churn.</strong>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/forks/usmanbvp/Telecom-Customer-Churn-Prediction?style=for-the-badge&logo=github&color=blue" alt="Forks">
-  <img src="https://img.shields.io/github/stars/usmanbvp/Telecom-Customer-Churn-Prediction?style=for-the-badge&logo=github&color=gold" alt="Stars">
-  <img src="https://img.shields.io/github/contributors/usmanbvp/Telecom-Customer-Churn-Prediction?style=for-the-badge&logo=github&color=green" alt="Contributors">
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License">
-  <img src="https://img.shields.io/badge/Python-3.8+-blue.svg?style=for-the-badge&logo=python" alt="Python">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" alt="Power BI">
-</p>
-
 ---
 
 ## 📝 Project Overview
