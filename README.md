@@ -136,8 +136,8 @@ We analyzed whether customer tenure (Account Length) plays a role in churn.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/usmanbvp/Telecom-Customer-Churn-Prediction.git
-cd Telecom-Customer-Churn-Prediction
+git clone https://github.com/SnehaChandravanshi/Telecom_Customer_Churn_Prediction.git
+cd Telecom_Customer_Churn_Prediction
 ```
 
 ### 2. Set Up a Virtual Environment (Optional but Recommended)
@@ -171,16 +171,6 @@ Open your browser and navigate to `http://127.0.0.1:5000/`.
 </div>
 
 ---
-
-## 🌐 Deployment
-This Flask application can be deployed to cloud hosting environments:
-*   **PythonAnywhere**: A live demo is deployed at [churnprediction.pythonanywhere.com](https://churnprediction.pythonanywhere.com/)
-*   **Heroku / Render / AWS**: Requires a `Procfile` containing `web: gunicorn app:app`.
-
----
-
-## 📄 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## ✉️ Contact
 For questions, suggestions, or support, please contact **chandravanshisneha102@gmail.com**.
